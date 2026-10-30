@@ -48,6 +48,7 @@
 - [Advanced Scene Switcher](https://github.com/WarmUpTill/SceneSwitcher) - Powerful automation tool for rule-based automated scene switching in complex workflows.
 - [Flowspire](https://github.com/DavidClaudeAI/Flowspire) - Organic auto-director that switches the shot based on who is speaking, for multi-speaker live productions.
 - [Source Dock](https://github.com/exeldro/obs-source-dock) - Pop any source out into a movable dock.
+- [Group Visibility Sync](https://github.com/Kiddabob/obs-group-visibility-sync) - Sync source show/hide changes inside shared groups from Preview to Program in OBS Studio 33 (Windows x64; early test release).
 - [Downstream Keyer](https://github.com/exeldro/obs-downstream-keyer) - Add persistent overlays across all scenes for consistent branding.
 - [Directory Watch Media](https://github.com/exeldro/obs-dir-watch-media) - Auto-update media source based on folder contents.
 - [Autostarter](https://github.com/DaviBe92/Autostarter) - Auto-launch programs like chatbots and tools when OBS starts.
